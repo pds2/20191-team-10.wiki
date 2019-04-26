@@ -1,4 +1,3 @@
-![](https://imgur.com/6XeeQVL)
 
 Alunos:
 
