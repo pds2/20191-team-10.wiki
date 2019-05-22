@@ -2,27 +2,26 @@
 
 Sistema de batalha em turnos simplificado, semelhante ao que vemos nos jogos da franquia Pokemon.
 
-Trabalharemos com atributos estáticos representados por letras entre A e F.
-
 IMPORTANTE: 
 - Procurar formas de trabalhar sempre com números inteiros (simplificar nossas vidas).
-- Fazer os tad's com o menor número de heranças possível, um Bug no método de um tad com herança vai comprometer todos os outros processos que dependem dele. Sempre usem composições no lugar de heranças quando possível.
-- Usem a versão C++ 14 standard.
+- Usem a versão C++ 11 standard.
 
 **1) Tad's:** Conceitos da matéria podem ser implementados ( Herança, Encapsulamento, Composição )
 
 	_**.TAD Pokemon:**_
 	
 	_nome
-
-	_atributos_estáticos_do_pokemon:
-		- força ( quanto de dano causa ao atacar )
-		- chance de crítico ( cada ataque tem uma chance fixa de dar 20% a mais de dano )
-		- defesa ( quanto subtrai do dano ao ser atacado )
-		- HP
+        _tipo
+	_atributos:
+		- ataque
+                - defesa ( quanto subtrai do dano ao ser atacado )
 		- agilidade ( quem tem maior agilidade age primeiro )
+		- hp
+		- crit ( valor que deve ser somado ao ataque em caso de ataque critico )
 
-	_perks_ou_características_especiais:
+        _**.TAD Especifico para cada Pokemon ( ex: TAD Bulbasauro ):**_
+
+       	_perks_ou_características_especiais: ( No momento é só uma ideia que pode ser implementada )
 		- Uma série de características passivas ( inatas ) a cada pokemon  no intuito de diversificar 
                 jogabilidade. Por exemplo : Primeape ( agressivo – aumenta o dano de crítico ).
 
@@ -43,12 +42,13 @@ IMPORTANTE:
 			- Mais rápido seus pokemons agem
 			- Maior o número de pokemons que o treinador pode ter
 			- Nível 1 : uma habilidade; Nível 4 (máximo) : todas as habilidades liberadas
+
 **2) Mecânicas :**
 
 	A) Rock, Paper, Scissors de atributos:
 
-	O que governa dano : força e crítico
-	O que governa defesa : defesa (>.<) e HP
+	O que governa dano : ataque e crítico
+	O que governa defesa : defesa e HP
 	O que governa a ordem de turnos : agilidade e liderança do treinador
 	
 	Quem tem muita força possui menos defesa e agilidade
@@ -59,13 +59,13 @@ IMPORTANTE:
 
 	C) Status effects : stuns,slows,poison,paralisys,blindness,etc.
 
-	D) Características especias: tipos (folha,agua,fogo,fantasma,psíquico), grande,etc.
+	D) Características especias: tipos (folha,agua,fogo,fantasma,psíquico), grande,etc. ( Candidatos a Polimorfismo )
 		As características especiais são passivas, ou seja, apenas modificam variáveis já implementadas. Por 
                 exemplo, um pokemon grande, caso atacado por uma habilidade que causa paralisia, tem menos chance de ser 
                 paralisado. Outro exemplo:
 		Pokemon's folha dão mais dano e recebem menos dano de pokemon's do tipo água.
 
-**3) Quanto ao que cada atributo representa:**
+**3) Quanto ao que cada atributo representa:** ( Será útil na hora de fazer a interface textual. Deixar mais legível )
 
 * Força A = 30 dano;	Defesa A =  -18 dano;		Agilidade A = 6;	
 * Força B = 25 dano;	Defesa B =  -15 dano;		Agilidade B = 5;
