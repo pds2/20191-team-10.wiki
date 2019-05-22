@@ -54,11 +54,12 @@ Pokemon::Pokemon(std::string nome,char tipo,int ataque,int defesa,int agilidade 
 Caso for necessário implementar algum header, no .h ao lado das funções coloque uma breve descrição do que ela faz.
 Por exemplo:
 
+
 #ifndef BATALHA_H
+
 #define BATALHA_H
 
-#include "pokemon.h"
-#include "pokemon_agua.h"
+#includes
 
 void verificar_morto(Pokemon *); // Verifica se o HP do pokemon é <=0. Caso seja gera uma exceção ou trata essa exceção
 
