@@ -28,10 +28,15 @@ Padrão para classes:
 
 class Classe{
      ...
+
      // Métodos Polimórficos :
+
      ...
+
      // Métodos para Manipulação do Tad:
+
      ...
+
      Basicamente, separe os métodos em categorias para facilitar a leitura. Utilize o pokemon.h como exemplo.
 };
 
