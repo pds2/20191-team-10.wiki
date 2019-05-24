@@ -4,7 +4,9 @@ Todos nomes com mais de uma palavra devem ter underline ( _ ) entre elas.
 
 Nomes de headers devem conter apenas letras minúsculas.
 
-Nomes de classes,variáveis e funções devem ter a primeira letra de cada palavra maiúscula.
+Nomes de classes devem ter a primeira letra de cada palavra maiúscula.
+
+Nomes de variáveis e funções podem ser nomeadas da forma que quiserem. Só colocar um underline entre as palavras do nome.
 
 Ex:
 
@@ -14,7 +16,7 @@ class Nome_Classe{
 
 int Name_Var;
 
-int Get_Var();
+int get_var();
 
 }
 
