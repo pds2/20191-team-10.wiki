@@ -12,6 +12,8 @@ Nomes de variáveis e funções podem ser nomeadas da forma que quiserem. Só co
 
 Ex:
 
+No arquivo "coisas.cpp" temos:
+
 #include "nome_de_header";
 
 class Nome_Classe{
