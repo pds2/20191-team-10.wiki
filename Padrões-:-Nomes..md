@@ -14,7 +14,7 @@ class Nome_Classe{
 
 int Name_Var;
 
-void Get_Var();
+int Get_Var();
 
 }
 
