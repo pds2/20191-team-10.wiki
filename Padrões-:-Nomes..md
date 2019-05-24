@@ -1,17 +1,22 @@
 Sintam-se a vontade para modificar e adicionar novos padrões posteriormente.
 
-Nomes com mais de uma palavra devem ter underline entre eles.
+Todos nomes com mais de uma palavra devem ter underline entre eles.
 
-Nomes de headers devem conter apenas letras minúsculas, Nomes de classes e variáveis devem ter a primeira letra 
-de cada palavra maiúscula.
+Nomes de headers devem conter apenas letras minúsculas.
+
+Nomes de classes,variáveis e funções devem ter a primeira letra de cada palavra maiúscula.
 
 Ex:
 
 #include "nome_de_header";
 
-Nome_Classe;
+class Nome_Classe{
 
-Name_Var;
+int Name_Var;
+
+void Get_Var();
+
+}
 
 ------------------------------------------
 Usar:
