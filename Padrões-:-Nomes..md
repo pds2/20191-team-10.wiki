@@ -4,7 +4,7 @@ Sintam-se a vontade para modificar e adicionar novos padrões posteriormente.
 
 Todos nomes com mais de uma palavra devem ter underline ( _ ) entre elas.
 
-Nomes de headers devem conter apenas letras minúsculas.
+Nomes de headers e .cpp devem conter apenas letras minúsculas.
 
 Nomes de classes devem ter a primeira letra de cada palavra maiúscula.
 
